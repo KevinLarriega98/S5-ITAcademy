@@ -1,12 +1,12 @@
-import './Hero.css'
+import './Hero.css';
 import illustrationHero from '../../assets/illustration-hero.svg';
 
 const Hero = () => {
     return (
         <section className="hero">
-            <div className="hero-container">
-                <div className="hero-media">
-                    <div className="hero-bg"></div>
+            <div className="container-max hero-container">
+                <div className="media-wrapper">
+                    <div className="media-bg"></div>
                     <img
                         src={illustrationHero}
                         alt="Illustration of the Bookmark app interface"
@@ -14,9 +14,9 @@ const Hero = () => {
                     />
                 </div>
 
-                <div className="hero-text">
-                    <h1>A Simple Bookmark Manager</h1>
-                    <p>
+                <div className="hero-text text-column">
+                    <h1 className="heading-primary">A Simple Bookmark Manager</h1>
+                    <p className="text-secondary">
                         A clean and simple interface to organize your favourite websites.
                         Open a new browser tab and see your sites load instantly. Try it for free.
                     </p>
@@ -27,7 +27,7 @@ const Hero = () => {
                 </div>
             </div>
         </section>
-    )
-}
+    );
+};
 
 export default Hero;
