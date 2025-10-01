@@ -1,0 +1,169 @@
+/* ===========================
+   Base styles
+=========================== */
+.navbar {
+    position: fixed;
+    width: 100%;
+    background: white;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease;
+}
+
+a img {
+    height: 30px;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+.btn {
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #5267DF;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #FA5959;
+    color: white;
+}
+
+.btn-terciary {
+    background-color: #f7f7f7;
+    color: black;
+}
+
+/* ===========================
+   Menu toggle button
+=========================== */
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+}
+
+.menu-toggle img {
+    width: 24px;
+    height: auto;
+}
+
+/* ===========================
+   Nav links
+=========================== */
+.nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 0;
+    gap: 1.5rem;
+    list-style: none;
+    height: 100vh;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* ===========================
+   Social icons
+=========================== */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 17rem;
+    list-style: none;
+}
+
+.social-icons img {
+    width: 24px;
+    height: auto;
+    transition: transform 0.2s ease;
+}
+
+/* ===========================
+   Navbar open state
+=========================== */
+.navbar.open {
+    background: rgba(47, 53, 79, 0.85);
+    backdrop-filter: blur(4px);
+}
+
+.navbar.open .nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    background: rgba(47, 53, 79, 0.85);
+    backdrop-filter: blur(4px);
+}
+
+.navbar.open .nav-links li {
+    border-top: 1px solid #ccc;
+    width: 90%;
+    padding: 1.25rem 0;
+    text-align: center;
+}
+
+.navbar.open .btn {
+    width: 100%;
+    border: 2px solid white;
+    font-size: 16px;
+    background: transparent;
+    font-weight: bold;
+}
+
+.navbar.open .nav-links a,
+.navbar.open .btn {
+    color: white;
+}
+
+/* ===========================
+   Responsive (desktop)
+=========================== */
+@media (min-width: 768px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        padding: 0;
+        background: transparent;
+        height: auto;
+    }
+
+    .nav-links li {
+        border-top: none;
+        width: auto;
+        padding: 0;
+    }
+
+    .social-icons {
+        display: none;
+    }
+}
