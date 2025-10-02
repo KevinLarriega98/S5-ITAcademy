@@ -1,4 +1,4 @@
-import './Tabs.css';
+﻿import './Tabs.css';
 import { useState } from 'react';
 
 import illustration1 from '../../assets/illustration-features-tab-1.svg';
@@ -25,7 +25,7 @@ const Tabs = () => {
     return (
         <section className="feature">
             <div className="container-max">
-                <div className="feature-text text-column">
+                <div className="text-column">
                     <h1 className="heading-primary">Features</h1>
                     <p className="text-secondary">
                         Our aim is to make it quick and easy for you to access your favourite websites.
