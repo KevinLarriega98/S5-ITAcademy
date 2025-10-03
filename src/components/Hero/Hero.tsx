@@ -1,10 +1,11 @@
 import './Hero.css';
+
 import illustrationHero from '../../assets/illustration-hero.svg';
 
 const Hero = () => {
     return (
-        <section className="hero">
-            <div className="container-max hero-container">
+        <section className="section hero">
+            <div className="container-max section-container">
                 <div className="media-wrapper">
                     <div className="media-bg"></div>
                     <img
@@ -14,7 +15,7 @@ const Hero = () => {
                     />
                 </div>
 
-                <div className="hero-text text-column">
+                <div className="section-text text-column">
                     <h1 className="heading-primary">A Simple Bookmark Manager</h1>
                     <p className="text-secondary">
                         A clean and simple interface to organize your favourite websites.

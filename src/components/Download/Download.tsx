@@ -1,4 +1,5 @@
 ﻿import './Download.css';
+
 import logoChrome from '../../assets/logo-chrome.svg';
 import logoFirefox from '../../assets/logo-firefox.svg';
 import logoOpera from '../../assets/logo-opera.svg';
@@ -19,9 +20,9 @@ const downloadCards: BrowserExtension[] = [
 
 const Download = () => {
     return (
-        <section className="download">
-            <div className="container-max download-container">
-                <div className="download-text text-column">
+        <section className="section">
+            <div className="container-max section-container">
+                <div className="section-intro text-column">
                     <h1 className="heading-primary">Download the extension</h1>
                     <p className="text-secondary">
                         We've got more browsers in the pipeline. Please do let us know if you've got a favourite you'd

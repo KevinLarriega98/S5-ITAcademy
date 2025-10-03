@@ -36,24 +36,26 @@ const Header = () => {
   };
 
   return (
-    <header>
+    <header className='site-header'>
       <nav className='navbar' ref={navbarRef}>
-        <a href="#">
-          <img src={logoBookmark} alt="Logo Bookmark" ref={logoRef} />
-        </a>
-        <button className="menu-toggle" aria-label="Toggle menu" onClick={toggleMenu}>
-          <img src={iconHamburger} alt="Menu icon" ref={menuIconRef} />
-        </button>
-        <ul className="nav-links">
-          <li><a href="#features">FEATURES</a></li>
-          <li><a href="#pricing">PRICING</a></li>
-          <li><a href="#contact">CONTACT</a></li>
-          <li><button className="btn btn-secondary">LOGIN</button></li>
-          <li className="social-icons">
-            <a href="#"><img src={iconFacebook} alt="Facebook" /></a>
-            <a href="#"><img src={iconTwitter} alt="Twitter" /></a>
-          </li>
-        </ul>
+        <div className='navbar-inner container-max'>
+          <a href="#">
+            <img src={logoBookmark} alt="Logo Bookmark" ref={logoRef} />
+          </a>
+          <button className='menu-toggle' aria-label="Toggle menu" onClick={toggleMenu}>
+            <img src={iconHamburger} alt="Menu icon" ref={menuIconRef} />
+          </button>
+          <ul className='nav-links'>
+            <li><a href="#features">FEATURES</a></li>
+            <li><a href="#pricing">PRICING</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><button className='btn btn-secondary'>LOGIN</button></li>
+            <li className='social-icons'>
+              <a href="#"><img src={iconFacebook} alt="Facebook" /></a>
+              <a href="#"><img src={iconTwitter} alt="Twitter" /></a>
+            </li>
+          </ul>
+        </div>
       </nav>
     </header>
   )

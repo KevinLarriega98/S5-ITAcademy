@@ -1,10 +1,4 @@
-.feature {
-    padding: 4rem 1rem 0;
-    display: flex;
-    justify-content: center;
-}
-
-.tabs {
+﻿.tabs {
     max-width: 500px;
     margin: 2rem auto;
     font-family: sans-serif;
@@ -51,12 +45,6 @@
     margin: 0 auto;
 }
 
-.tab-text {
-    max-width: 500px;
-    align-items: center;
-    text-align: center;
-}
-
 @media (min-width: 768px) {
     .tabs {
         margin: 2rem 0;
@@ -81,11 +69,5 @@
 
     .media-wrapper {
         flex: 1;
-    }
-
-    .tab-text {
-        flex: 1;
-        align-items: flex-start;
-        text-align: left;
     }
 }

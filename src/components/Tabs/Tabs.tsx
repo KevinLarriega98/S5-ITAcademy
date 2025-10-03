@@ -23,9 +23,9 @@ const Tabs = () => {
     const [activeTab, setActiveTab] = useState(1);
 
     return (
-        <section className="feature">
-            <div className="container-max">
-                <div className="text-column">
+        <section className="section">
+            <div className="container-max section-container section-container--tight">
+                <div className="section-intro text-column">
                     <h1 className="heading-primary">Features</h1>
                     <p className="text-secondary">
                         Our aim is to make it quick and easy for you to access your favourite websites.
@@ -53,7 +53,7 @@ const Tabs = () => {
                                 <div className="media-bg-tab"></div>
                                 <img src={tab.image} alt={`Illustration ${tab.id}`} className="hero-image" />
                             </div>
-                            <div className="tab-text text-column">
+                            <div className="section-text text-column">
                                 <h1 className="heading-primary">{tab.heading}</h1>
                                 <p className="text-secondary">{tab.text}</p>
                                 <button className="btn btn-primary tab-content-btn">More info</button>

@@ -1,26 +1,6 @@
-﻿.download {
-    padding: 4rem 1rem;
-    display: flex;
-    justify-content: center;
-}
-
-.download-container {
+﻿.download-cards {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 3rem;
-    text-align: center;
-}
-
-.download-text {
-    max-width: 34rem;
-    align-items: center;
-}
-
-.download-cards {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     justify-content: center;
     gap: 2.5rem;
     width: 100%;
@@ -34,14 +14,12 @@
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
-    align-items: center;
     overflow: hidden;
 }
 
 .download-card-body {
     width: 100%;
     padding: 3rem 2.5rem 2rem;
-    align-items: center;
 }
 
 .download-card-logo {
