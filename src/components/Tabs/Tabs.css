@@ -23,6 +23,11 @@
     cursor: pointer;
     font-weight: 500;
     border: none;
+    transition: color 0.2s ease;
+}
+
+.tab-btn:hover {
+    color: #FA5959;
 }
 
 .tab-btn.active {

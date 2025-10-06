@@ -55,6 +55,11 @@
     text-decoration: none;
     color: #333;
     font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #FA5959;
 }
 
 .social-icons {

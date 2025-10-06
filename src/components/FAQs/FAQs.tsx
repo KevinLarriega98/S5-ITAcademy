@@ -1,6 +1,7 @@
-import './FAQs.css';
+import "./FAQs.css";
 
-import arrowIcon from '../../assets/icon-arrow.svg';
+import arrowIcon from "../../assets/icon-arrow.svg";
+import arrowIconRed from "../../assets/icon-red-arrow.svg";
 
 type FAQItem = {
     id: string;
@@ -10,24 +11,24 @@ type FAQItem = {
 
 const faqItems: FAQItem[] = [
     {
-        id: 'bookmark',
-        question: 'What is Bookmark?',
-        answer: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+        id: "bookmark",
+        question: "What is Bookmark?",
+        answer: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
     },
     {
-        id: 'request',
-        question: 'How can I request a new browser?',
-        answer: 'Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.',
+        id: "request",
+        question: "How can I request a new browser?",
+        answer: "Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.",
     },
     {
-        id: 'mobile',
-        question: 'Is there a mobile app?',
-        answer: 'Aliquam erat volutpat. Nam dui mi, tincidunt quis.',
+        id: "mobile",
+        question: "Is there a mobile app?",
+        answer: "Aliquam erat volutpat. Nam dui mi, tincidunt quis.",
     },
     {
-        id: 'chromium',
-        question: 'What about other Chromium browsers?',
-        answer: 'Aliquam erat volutpat. Nam dui mi, tincidunt quis.',
+        id: "chromium",
+        question: "What about other Chromium browsers?",
+        answer: "Aliquam erat volutpat. Nam dui mi, tincidunt quis.",
     },
 ];
 
@@ -48,7 +49,22 @@ const FAQs = () => {
                         <details key={id} className="faqs-item">
                             <summary className="faqs-question">
                                 <span>{question}</span>
-                                <img src={arrowIcon} alt="" aria-hidden="true" className="faqs-arrow" />
+                                <span className="faqs-arrow-wrapper">
+                                    <img
+                                        src={arrowIcon}
+                                        alt=""
+                                        aria-hidden="true"
+                                        className="faqs-arrow"
+                                        data-arrow="default"
+                                    />
+                                    <img
+                                        src={arrowIconRed}
+                                        alt=""
+                                        aria-hidden="true"
+                                        className="faqs-arrow"
+                                        data-arrow="open"
+                                    />
+                                </span>
                             </summary>
                             <p className="faqs-answer text-secondary">{answer}</p>
                         </details>

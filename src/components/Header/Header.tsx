@@ -2,7 +2,7 @@ import './Header.css'
 import { useRef } from 'react';
 
 import logoBookmark from '../../assets/logo-bookmark.svg';
-import logoBookmarkWhite from '../../assets/logo-bookmark-all-white.svg';
+import logoBookmarkAllWhite from '../../assets/logo-bookmark-all-white.svg';
 import iconClose from '../../assets/icon-close.svg';
 import iconHamburger from '../../assets/icon-hamburger.svg';
 import iconFacebook from '../../assets/icon-facebook.svg';
@@ -25,7 +25,7 @@ const Header = () => {
     if (navbar.classList.contains('open')) {
       menuIcon.src = iconClose;
       menuIcon.alt = 'Close menu icon';
-      logo.src = logoBookmarkWhite;
+      logo.src = logoBookmarkAllWhite;
       logo.alt = 'Logo Bookmark White';
     } else {
       menuIcon.src = iconHamburger;
