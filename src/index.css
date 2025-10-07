@@ -44,12 +44,12 @@ body {
   color: #FA5959;
 }
 
-.btn-terciary {
+.btn-tertiary {
   background-color: #f7f7f7;
   color: black;
 }
 
-.btn-terciary:hover {
+.btn-tertiary:hover {
   background-color: white;
   border-color: black;
   color: black;

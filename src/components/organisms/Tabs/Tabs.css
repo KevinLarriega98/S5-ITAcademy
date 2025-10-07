@@ -44,7 +44,7 @@
     display: flex;
 }
 
-.tab-content-btn {
+.tab-content .btn {
     margin: 0 auto;
 }
 
@@ -65,7 +65,7 @@
         border: none;
     }
 
-    .tab-btn + .tab-btn {
+    .tab-btn+.tab-btn {
         border-left: 1px solid #ccc;
     }
 

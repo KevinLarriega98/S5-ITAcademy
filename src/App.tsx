@@ -1,11 +1,6 @@
 import './App.css'
 
-import Download from './components/Download/Download'
-import FAQs from './components/FAQs/FAQs'
-import Footer from './components/Footer/Footer'
-import Header from './components/Header/Header'
-import Hero from './components/Hero/Hero'
-import Tabs from './components/Tabs/Tabs'
+import { Download, FAQs, Footer, Header, Hero, Tabs } from './components/organisms'
 
 function App() {
   return (

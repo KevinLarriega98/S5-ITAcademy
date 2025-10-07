@@ -1,7 +1,10 @@
 import "./FAQs.css";
 
-import arrowIcon from "../../assets/icon-arrow.svg";
-import arrowIconRed from "../../assets/icon-red-arrow.svg";
+import { Button } from "../../atoms";
+import { FaqItem } from "../../molecules";
+
+import arrowIcon from "../../../assets/icon-arrow.svg";
+import arrowIconRed from "../../../assets/icon-red-arrow.svg";
 
 type FAQItem = {
     id: string;
@@ -46,35 +49,18 @@ const FAQs = () => {
 
                 <div className="faqs-accordion">
                     {faqItems.map(({ id, question, answer }) => (
-                        <details key={id} className="faqs-item">
-                            <summary className="faqs-question">
-                                <span>{question}</span>
-                                <span className="faqs-arrow-wrapper">
-                                    <img
-                                        src={arrowIcon}
-                                        alt=""
-                                        aria-hidden="true"
-                                        className="faqs-arrow"
-                                        data-arrow="default"
-                                    />
-                                    <img
-                                        src={arrowIconRed}
-                                        alt=""
-                                        aria-hidden="true"
-                                        className="faqs-arrow"
-                                        data-arrow="open"
-                                    />
-                                </span>
-                            </summary>
-                            <p className="faqs-answer text-secondary">{answer}</p>
-                        </details>
+                        <FaqItem
+                            key={id}
+                            question={question}
+                            answer={answer}
+                            defaultArrow={arrowIcon}
+                            activeArrow={arrowIconRed}
+                        />
                     ))}
                 </div>
 
                 <div className="faqs-cta">
-                    <button type="button" className="btn btn-primary">
-                        More info
-                    </button>
+                    <Button>More info</Button>
                 </div>
             </div>
         </section>
