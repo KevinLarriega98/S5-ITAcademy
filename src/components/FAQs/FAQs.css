@@ -20,8 +20,6 @@
     font-weight: 500;
     color: #282c49;
     cursor: pointer;
-    background-color: transparent;
-    list-style: none;
 }
 
 .faqs-question span:not(.faqs-arrow-wrapper) {
