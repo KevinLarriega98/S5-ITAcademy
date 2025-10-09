@@ -1,73 +1,86 @@
-# React + TypeScript + Vite
+# 🚀 Sprint 5 - React Atomic Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Responsive landing page refactored for Sprint 5 of the IT Academy Bootcamp.  
+The original Sprint 1 layout now runs on a React + TypeScript + Vite stack that follows the Atomic Design methodology and includes automated testing with Vitest.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Highlights
 
-## React Compiler
+- Migrated the static HTML/CSS landing page into reusable React components.
+- Applied Atomic Design across atoms, molecules, and organisms with component-scoped styles.
+- Added interactive behaviour for tabs, FAQ accordion, email validation, and hero/navigation states.
+- Introduced unit tests to protect the most important organisms and user flows.
+- Migration boosts component reuse, keeps styles encapsulated, and makes future sections easier to iterate.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## 🧱 Project Architecture (Atomic)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```plaintext
+Sprint 5/
+└── src/
+    ├── app.tsx             # Root layout that stitches all organisms together
+    ├── assets/             # Icons, images, and static assets
+    ├── main.css            # Global resets and shared utilities
+    └── components/
+        ├── atoms/          # Button, Input and other single-purpose building blocks
+        ├── molecules/      # Download cards, tab triggers, FAQ item, newsletter form
+        └── organisms/      # Header, Hero, Tabs, Download, FAQs, Footer sections
+├── index.html              # Vite HTML entry point
+├── package.json            # Project metadata and npm scripts
+├── vite.config.ts          # Vite configuration for React + TypeScript
+├── tsconfig.json           # Base TypeScript compiler options
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Highlights:
+- Each component keeps its own `.tsx` + `.css` files to avoid collisions while keeping styling simple.
+- Props are typed end-to-end thanks to TypeScript.
+- Reused atoms (for example `Button`, `Input`) across multiple sections to reduce duplication.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🎨 UX Improvements vs Sprint 1
+
+- Header and navbar: mobile menu toggles smoothly and closes on outside interactions.
+- Hero and CTA: reused button atom for consistent styling and behaviour.
+- Feature tabs: switching tabs swaps content instantly without page reloads.
+- FAQs: accordion molecules manage their own expanded state with accessible markup.
+- Download section: platform cards pull from a single data source to keep copy in sync.
+- Footer: newsletter form validates email on blur and surfaces feedback in real time.
+
+---
+
+## 🛠️ Tech Stack
+
+- React 19 + TypeScript 5
+- Vite 7 for fast development and builds
+- Plain CSS imported per component to keep styles isolated
+- Vitest 3 + React Testing Library 16 + jsdom for unit and component testing
+- ESLint with a modern TypeScript configuration
+
+---
+
+## ▶️ Getting Started
+
+```bash
+git clone https://github.com/KevinLarriega98/S5-ITAcademy.git
+cd S5-ITAcademy
+npm install
 ```
+
+- `npm run dev` starts the Vite dev server with hot module replacement.
+- `npm run test` (alias `npm test`) runs the Vitest suite in watch mode.
+
+---
+
+## 🧪 Testing Overview
+
+What is covered:
+- Header: CTA links render correctly and navigation layout stays intact.
+- Tabs: only the active panel displays when users switch between tab buttons.
+- FAQs: accordion opens and closes while keeping keyboard focus.
+- Footer: newsletter form shows the validation helper states.
+
+Tooling: Vitest, React Testing Library, and jsdom to simulate the DOM environment.  
+Command: `npm run test`
